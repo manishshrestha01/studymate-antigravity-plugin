@@ -1,0 +1,27 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "studymate",
+  "displayName": "StudyMate",
+  "version": "1.0.3",
+  "description": "Search Pokhara University BE Computer Engineering notes, syllabi, and past question papers with a public, read-only MCP connection.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "List all eight semesters and show each subject's course code.",
+    "Find Digital Logic past question papers for Semester 1.",
+    "Show me the unit-wise syllabus for Data Communication."
+  ],
+  "author": {
+    "name": "Manish Shrestha",
+    "url": "https://github.com/manishshrestha01"
+  },
+  "homepage": "https://www.manishshrestha012.com.np/docs",
+  "repository": "https://github.com/manishshrestha01/studymate-antigravity-plugin",
+  "license": "Proprietary",
+  "keywords": [
+    "education",
+    "pokhara-university",
+    "computer-engineering",
+    "study-materials",
+    "mcp"
+  ]
+}
