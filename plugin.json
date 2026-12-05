@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "studymate",
   "displayName": "StudyMate",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Search Pokhara University BE Computer Engineering notes, syllabi, and past question papers with a public, read-only MCP connection.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
